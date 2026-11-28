@@ -28,7 +28,8 @@ services:
         sync: false   # optional: Render Redis URL for persistent URL shortener links
 
   # ── Frontend: Vite SPA (static site) ──────────────────────────────────────
-  - type: static
+  - type: web
+    runtime: static
     name: tolz-client
     rootDir: client
     buildCommand: npm install && npm run build
